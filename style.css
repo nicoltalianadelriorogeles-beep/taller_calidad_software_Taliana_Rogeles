@@ -1,0 +1,347 @@
+/* =========================
+   CONFIGURACIÓN GENERAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+
+    background: linear-gradient(
+        135deg,
+        #6a0dad,
+        #8e44ad,
+        #c77dff,
+        #e0aaff
+    );
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* =========================
+   CONTENEDOR DEL LOGIN
+========================= */
+
+.login-container {
+    width: 400px;
+    background: rgba(255, 255, 255, 0.95);
+
+    padding: 45px;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 20px 50px rgba(50, 0, 80, 0.35);
+
+    text-align: center;
+}
+
+
+/* =========================
+   ICONO
+========================= */
+
+.login-icon {
+    width: 80px;
+    height: 80px;
+
+    margin: 0 auto 20px;
+
+    background: linear-gradient(
+        135deg,
+        #6a0dad,
+        #b565d9
+    );
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    font-size: 35px;
+
+    box-shadow:
+        0 10px 25px rgba(106, 13, 173, 0.35);
+}
+
+
+/* =========================
+   TÍTULO
+========================= */
+
+.login-container h1 {
+    color: #4b0082;
+
+    font-size: 30px;
+
+    margin-bottom: 10px;
+}
+
+
+/* =========================
+   SUBTÍTULO
+========================= */
+
+.subtitle {
+    color: #777;
+
+    font-size: 14px;
+
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   CAMPOS
+========================= */
+
+.input-group {
+    text-align: left;
+
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+
+    color: #4b0082;
+
+    font-weight: bold;
+
+    margin-bottom: 8px;
+}
+
+.input-group input {
+    width: 100%;
+
+    padding: 14px 16px;
+
+    border: 2px solid #e5d5f5;
+
+    border-radius: 12px;
+
+    font-size: 15px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #8e44ad;
+
+    box-shadow:
+        0 0 0 4px rgba(142, 68, 173, 0.12);
+}
+
+
+/* =========================
+   BOTÓN
+========================= */
+
+.login-button {
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: linear-gradient(
+        135deg,
+        #6a0dad,
+        #9b59b6
+    );
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    box-shadow:
+        0 8px 20px rgba(106, 13, 173, 0.3);
+}
+
+.login-button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 12px 25px rgba(106, 13, 173, 0.4);
+}
+
+.login-button:active {
+    transform: translateY(0);
+}
+
+
+/* =========================
+   PIE
+========================= */
+
+.login-footer {
+    margin-top: 25px;
+
+    color: #888;
+
+    font-size: 13px;
+}
+
+
+/* =========================
+   CRUD DE USUARIOS
+========================= */
+
+.users-container {
+    width: 90%;
+    max-width: 1100px;
+
+    background: rgba(255, 255, 255, 0.96);
+
+    padding: 40px;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 20px 50px rgba(50, 0, 80, 0.35);
+
+    text-align: center;
+}
+
+.users-container h1 {
+    color: #4b0082;
+    margin-bottom: 10px;
+}
+
+
+/* TABLA */
+
+table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    margin-top: 10px;
+
+    overflow: hidden;
+
+    border-radius: 12px;
+}
+
+thead {
+    background: linear-gradient(
+        135deg,
+        #6a0dad,
+        #9b59b6
+    );
+
+    color: white;
+}
+
+th,
+td {
+    padding: 14px;
+
+    border-bottom: 1px solid #eee;
+
+    text-align: center;
+}
+
+tbody tr:hover {
+    background: #f8f0ff;
+}
+
+
+/* BOTÓN EDITAR */
+
+.edit-button {
+    display: inline-block;
+
+    padding: 8px 12px;
+
+    background: #9b59b6;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 8px;
+
+    margin: 3px;
+}
+
+.edit-button:hover {
+    background: #7d3c98;
+}
+
+
+/* BOTÓN ELIMINAR */
+
+.delete-button {
+    display: inline-block;
+
+    padding: 8px 12px;
+
+    background: #d63384;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 8px;
+
+    margin: 3px;
+}
+
+.delete-button:hover {
+    background: #b02a6f;
+}
+
+
+/* ENLACES */
+
+.login-footer a,
+.users-container > a {
+    color: #6a0dad;
+
+    font-weight: bold;
+
+    text-decoration: none;
+}
+
+.login-footer a:hover,
+.users-container > a:hover {
+    text-decoration: underline;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .users-container {
+        width: 95%;
+        padding: 20px;
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 700px;
+    }
+
+}
